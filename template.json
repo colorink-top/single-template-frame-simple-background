@@ -1,0 +1,11 @@
+{
+  "name": "Simple Background Frame",
+  "margin": {
+    "top": 65,
+    "right": 65,
+    "bottom": 65,
+    "left": 65
+  },
+  "template_version": 1,
+  "path": "https://colorink-top.github.io/single-template-frame-simple-background/template.json"
+}
